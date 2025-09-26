@@ -1,0 +1,125 @@
+/* General Styles */
+body {
+  background-color: #FFDAB9;
+  color: black;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header */
+header {
+  background-color: orange;
+  text-align: center;
+  padding: 20px;
+  color: white;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5em;
+}
+
+header p {
+  margin: 5px 0 0;
+  font-size: 1.2em;
+}
+
+/* Navigation */
+/* Modern Professional Navigation */
+nav {
+    background-color: LightSalmon;
+    text-align: center;
+    padding: 15px 0;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* subtle shadow */
+    position: sticky; /* stays at top when scrolling */
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style: none;
+    display: inline-flex;
+    gap: 30px; /* spacing between links */
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+    font-size: 18px;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+    background-color: darkorange;
+    color: white;
+    transform: scale(1.1); /* subtle zoom effect on hover */
+}
+
+/* Active page link style */
+nav ul li a.active {
+    background-color: orange;
+    color: white;
+}
+
+/* Responsive Navigation for mobile */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav ul li a {
+        display: block;
+    }
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Sections */
+section {
+  background-color: LightPink;
+  margin: 20px auto;
+  padding: 20px;
+  width: 90%;
+  border-radius: 8px;
+}
+
+section h2 {
+  color: orange;
+  margin-top: 0;
+}
+
+/* Cover Image */
+.cover img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Owner Section */
+.owner .owner-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.owner img {
+  width: 250px;
+  border-radius: 10px;
+}
+
+/* Footer */
+footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}

@@ -1,0 +1,410 @@
+/* Services Section */
+.services {
+  text-align: center;
+}
+
+.services h2 {
+  color: DarkGreen;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+.service-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background-color: peach;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  
+}
+video-cover {
+            position: relative;
+            width: 100%;
+            height: 100vh; /* Full screen height */
+            overflow: hidden;
+        }
+
+
+        <style>
+        .<style>
+        .cover-video-container {
+            width: 100%;
+            max-width: 100px;  /* Smaller width */
+            height: 80px;     /* Smaller height */
+            margin: 10px auto; /* Centered with margin */
+            overflow: hidden;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+			background-color: #ff1493;
+        }
+
+        .cover-video {
+            width: 100%;
+            height: 30%;
+            object-fit: cover;
+            display: block;
+			
+			
+        }
+    
+/* Centered button wrapper */
+        .button-container {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        /* Apply button styling */
+        .apply-button {
+            background-color:#ff1493;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+
+        /* Hover effect */
+        .apply-button:hover {
+            background-color: pink;
+        }
+
+        /* Active (pressed) effect */
+        .apply-button:active {
+            background-color: blue;
+        }
+    </style>
+</head>
+
+/* Footer */
+.footer-table{
+	width:100%;
+	background-color: pink;
+	padding: 20px;
+	text-align: center;
+	color: white;
+font-size:1.17em;
+}
+  
+/* Responsive */
+@media (max-width: 768px) {
+  .logo-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .service-cards {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .hero-text {
+    font-size: 1.5rem;
+  }
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Makoma's Daycare</title>
+  <style>
+    /* Reset and base */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+      color: #333;
+    }
+
+    /* Container widths */
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .header-table {
+      width: 100%;
+      background-color: orange;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    .header-table img {
+      max-width: 120px;
+      height: auto;
+    }
+
+    .title {
+      font-size: 2rem;
+      font-weight: bold;
+      display: block;
+      margin-top: 10px;
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      margin-top: 5px;
+      color: #555;
+    }
+
+    /* Navigation */
+    .nav-table {
+      width: 100%;
+      background-color: LightSalmon;
+      padding: 10px 0;
+      text-align: center;
+    }
+
+    .nav-table a {
+      color: #333;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    .nav-table a:hover {
+      text-decoration: underline;
+    }
+
+    /* Cover Video */
+    .cover-video-container {
+      width: 100%;
+      max-width: 100%;
+      height: 400px;
+      overflow: hidden;
+      border-radius: 10px;
+      margin: 30px auto;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      background-color: #ff1493;
+    }
+
+    .cover-video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Apply Button */
+    .button-container {
+      background-color: #ff9999;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    .apply-button {
+      background-color: #ff69b4;
+      color: white;
+      padding: 12px 24px;
+      text-decoration: none;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    .apply-button:hover {
+      background-color: #ff1493;
+    }
+
+    .apply-button:active {
+      background-color: #c71585;
+    }
+
+    /* Hero Section */
+    .hero-table {
+      width: 100%;
+      background-color: LightPink;
+      height: 200px;
+      text-align: center;
+      color: white;
+      font-size: 2rem;
+      font-weight: bold;
+      padding: 50px 20px;
+    }
+
+    /* Mission Section */
+    .mission-table {
+      width: 100%;
+      background-color: #ff1493;
+      border-radius: 10px;
+      margin-top: 30px;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      box-sizing: border-box;
+    }
+
+    .mission-table h2 {
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    .mission-table p {
+      font-size: 18px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    /* Services Section */
+    .services-table {
+      width: 100%;
+      background-color: Moccasin;
+      padding: 20px 10px;
+      margin-top: 30px;
+      border-radius: 10px;
+      box-sizing: border-box;
+      text-align: center;
+    }
+
+    .services-table b {
+      font-size: 20px;
+      color: pink;
+    }
+
+    .services-table td {
+      padding: 15px;
+      vertical-align: top;
+      max-width: 33%;
+    }
+
+    /* Cover Picture */
+    .cover-img-table {
+      width: 80%;
+      margin: 30px auto;
+      height: auto;
+      text-align: center;
+    }
+
+    .cover-img-table img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    /* Footer */
+    .footer-table {
+      width: 100%;
+      background-color: black;
+      color: pink;
+      padding: 20px 0;
+      text-align: center;
+      font-size: 14px;
+      margin-top: 50px;
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 768px) {
+      .cover-video-container {
+        height: 250px;
+      }
+
+      .hero-table {
+        font-size: 1.5rem;
+        padding: 30px 10px;
+        height: 150px;
+      }
+
+      .mission-table h2 {
+        font-size: 22px;
+      }
+
+      .mission-table p {
+        font-size: 16px;
+        padding: 0 10px;
+      }
+
+      .services-table td {
+        display: block;
+        max-width: 100%;
+        padding: 10px 0;
+      }
+
+      .services-table {
+        padding: 10px;
+      }
+
+      .cover-img-table {
+        width: 100%;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .apply-button {
+        padding: 10px 20px;
+        font-size: 14px;
+      }
+    }
+
+  </style>
+  <style>
+        /* Make the video cover the whole background */
+        .background-video {
+            position: fixed;
+            right: 0;
+            bottom: 0;
+            min-width: 100%;
+            min-height: 100%;
+            z-index: -1;
+            object-fit: cover;
+        }
+
+        /* Content styling */
+        .content {
+            position: relative;
+            z-index: 1;
+            color: white;
+            text-align: center;
+            padding: 50px;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+    <style>
+
+    /* Make the video cover the whole background */
+        .background-video {
+            position: fixed;
+            right: 0;
+            bottom: 0;
+            min-width: 100%;
+            min-height: 100%;
+            z-index: -1;
+            object-fit: cover;
+        }
+
+        /* Content styling */
+        .content {
+            position: relative;
+            z-index: 1;
+            color: white;
+            text-align: center;
+            padding: 50px;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+    </style>
